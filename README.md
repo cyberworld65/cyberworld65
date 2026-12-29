@@ -37,4 +37,4 @@ This repository will document my progress,
 learning experiences and future developments
 as I grow in the cybersecurity field.
 
-Thanks for visiting!
+Thanks for visiting!.
